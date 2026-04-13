@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mentions légales, CGV & Politique de confidentialité – EducaPro</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --ink: #0d1117;
+      --cream: #f9f5ee;
+      --gold: #e8a844;
+      --teal: #1a7f74;
+      --teal-light: #d4f0ec;
+      --soft: #f2ede4;
+      --muted: #7a7060;
+      --radius: 16px;
+    }
+    body { font-family: 'DM Sans', sans-serif; background: var(--cream); color: var(--ink); line-height: 1.7; }
+
+    /* NAV */
+    nav {
+      background: var(--ink);
+      padding: 1.2rem 4rem;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .logo { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1.3rem; color: white; text-decoration: none; }
+    .logo span { color: var(--gold); }
+    .back-btn {
+      color: rgba(255,255,255,.7);
+      text-decoration: none;
+      font-size: .9rem;
+      display: flex; align-items: center; gap: .4rem;
+      transition: color .2s;
+    }
+    .back-btn:hover { color: var(--gold); }
+
+    /* TABS */
+    .tabs-bar {
+      background: white;
+      border-bottom: 2px solid rgba(13,17,23,.08);
+      padding: 0 4rem;
+      display: flex; gap: 0;
+      position: sticky; top: 0; z-index: 10;
+    }
+    .tab-btn {
+      padding: 1.1rem 1.8rem;
+      font-family: 'DM Sans', sans-serif;
+      font-size: .9rem;
+      font-weight: 600;
+      color: var(--muted);
+      background: none;
+      border: none;
+      border-bottom: 3px solid transparent;
+      cursor: pointer;
+      transition: color .2s, border-color .2s;
+      margin-bottom: -2px;
+      white-space: nowrap;
+    }
+    .tab-btn:hover { color: var(--teal); }
+    .tab-btn.active { color: var(--teal); border-bottom-color: var(--teal); }
+
+    /* CONTENT */
+    .tab-content { display: none; max-width: 800px; margin: 0 auto; padding: 4rem 2rem; }
+    .tab-content.active { display: block; }
+
+    h1 { font-family: 'Syne', sans-serif; font-size: 2rem; font-weight: 800; margin-bottom: .5rem; }
+    .subtitle { color: var(--muted); font-size: .9rem; margin-bottom: 3rem; padding-bottom: 1.5rem; border-bottom: 1px solid rgba(13,17,23,.1); }
+
+    h2 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin: 2.5rem 0 .8rem;
+      color: var(--teal);
+      display: flex; align-items: center; gap: .6rem;
+    }
+    h2::before { content: ''; width: 4px; height: 1.1rem; background: var(--gold); border-radius: 2px; flex-shrink: 0; }
+
+    p { margin-bottom: .8rem; font-size: .95rem; color: #2d2d2d; }
+    ul { margin: .5rem 0 .8rem 1.2rem; }
+    ul li { font-size: .95rem; color: #2d2d2d; margin-bottom: .4rem; }
+    a { color: var(--teal); }
+
+    .info-block {
+      background: var(--soft);
+      border-radius: var(--radius);
+      padding: 1.2rem 1.5rem;
+      margin: .8rem 0;
+      font-size: .9rem;
+    }
+    .info-block strong { display: block; margin-bottom: .3rem; }
+
+    /* FOOTER */
+    footer {
+      background: var(--ink);
+      color: rgba(255,255,255,.5);
+      text-align: center;
+      padding: 2rem;
+      font-size: .85rem;
+      margin-top: 4rem;
+    }
+    footer a { color: var(--gold); text-decoration: none; }
+
+    @media (max-width: 768px) {
+      nav { padding: 1rem 1.5rem; }
+      .tabs-bar { padding: 0 1rem; overflow-x: auto; }
+      .tab-content { padding: 2.5rem 1.5rem; }
+      .tab-btn { padding: 1rem 1rem; font-size: .8rem; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="educaprocours.html" class="logo">Educa<span>Pro</span></a>
+  <a href="educaprocours.html" class="back-btn">← Retour au site</a>
+</nav>
+
+<!-- TABS -->
+<div class="tabs-bar">
+  <button class="tab-btn active" onclick="showTab('mentions')">Mentions légales</button>
+  <button class="tab-btn" onclick="showTab('cgv')">CGV</button>
+  <button class="tab-btn" onclick="showTab('confidentialite')">Politique de confidentialité</button>
+</div>
+
+<!-- ══════════════════════════════ MENTIONS LÉGALES ══════════════════════════════ -->
+<div id="mentions" class="tab-content active">
+  <h1>Mentions légales</h1>
+  <p class="subtitle">Conformément aux dispositions de la loi n°2004-575 du 21 juin 2004 pour la confiance en l'économie numérique.</p>
+
+  <h2>1. Informations légales</h2>
+  <div class="info-block">
+    <strong>Nom de l'entreprise :</strong> Éducapro<br>
+    <strong>Forme juridique :</strong> Auto-entrepreneur<br>
+    <strong>Siège social :</strong> 1 rue Marguerin, 75014 Paris<br>
+    <strong>Numéro SIRET/SIREN :</strong> 908 519 465
+  </div>
+
+  <h2>2. Responsable de publication</h2>
+  <div class="info-block">
+    <strong>Responsable :</strong> Lilia DERGUINI<br>
+    📧 <a href="mailto:educapro.cours@gmail.com">educapro.cours@gmail.com</a><br>
+    📞 06.36.23.33.24
+  </div>
+
+  <h2>3. Hébergement</h2>
+  <div class="info-block">
+    <strong>Hébergeur :</strong> Google Sites (Google LLC)<br>
+    <strong>Adresse :</strong> 1600 Amphitheatre Parkway, Mountain View, CA 94043, États-Unis<br>
+    <strong>Tél. :</strong> +1 650-253-0000
+  </div>
+
+  <h2>4. Propriété intellectuelle</h2>
+  <p>Tout le contenu du site Éducapro (textes, images, logos, etc.) est protégé par le droit d'auteur et ne peut être reproduit sans autorisation expresse.</p>
+
+  <h2>5. Responsabilité</h2>
+  <p>Éducapro ne pourra être tenue responsable des dommages directs et indirects causés au matériel de l'utilisateur lors de l'accès au site educaprocours.com.</p>
+  <p>Éducapro ne peut également être tenue responsable des contenus des sites externes liés au sien par des liens hypertextes.</p>
+
+  <h2>6. Données personnelles (RGPD)</h2>
+  <p>Les informations personnelles collectées via le site educaprocours.com sont enregistrées par Éducapro pour :</p>
+  <ul>
+    <li>Répondre aux demandes et établir des devis ou factures</li>
+    <li>Gérer les communications commerciales</li>
+    <li>Améliorer l'expérience utilisateur</li>
+    <li>Assurer la gestion administrative et comptable conformément aux obligations légales</li>
+  </ul>
+  <p>Conformément à la loi « Informatique et Libertés » et au RGPD, vous disposez d'un droit d'accès, de rectification et de suppression de vos données. Pour l'exercer, contactez : <a href="mailto:educapro.cours@gmail.com">educapro.cours@gmail.com</a></p>
+
+  <h2>7. Cookies</h2>
+  <p>Le site educaprocours.com utilise des cookies pour améliorer l'expérience utilisateur et établir des statistiques de fréquentation. L'utilisateur peut configurer son navigateur pour refuser les cookies.</p>
+</div>
+
+<!-- ══════════════════════════════ CGV ══════════════════════════════ -->
+<div id="cgv" class="tab-content">
+  <h1>Conditions Générales de Vente</h1>
+  <p class="subtitle">Les présentes CGV régissent les relations entre Éducapro et ses clients via le site www.educaprocours.com.</p>
+
+  <h2>1. Introduction</h2>
+  <p>Les présentes Conditions Générales de Vente régissent les relations entre Éducapro (ci-après "nous"), prestataire de services de cours particuliers, et les utilisateurs (ci-après "vous" ou "le client") qui souhaitent bénéficier de nos services via le site www.educaprocours.com.</p>
+  <p>En utilisant notre site et en passant une commande, vous acceptez ces conditions dans leur intégralité.</p>
+
+  <h2>2. Description des services</h2>
+  <p>Éducapro propose des cours particuliers dans toutes les matières et pour tous les niveaux (maternelle, primaire, collège et lycée). Les cours sont dispensés à distance par visioconférence, selon les modalités convenues lors de la commande.</p>
+
+  <h2>3. Modalités de réservation</h2>
+  <p>Les clients peuvent réserver des cours via le site en remplissant le formulaire de contact, puis en sélectionnant la matière, le niveau et le créneau horaire souhaité via Calendly. Une fois la réservation effectuée, la tutrice sera assignée en fonction de la demande.</p>
+
+  <h2>4. Prix</h2>
+  <p>Les prix des cours sont indiqués en euros (€) et incluent toutes les taxes applicables. Éducapro se réserve le droit de modifier les prix à tout moment. Les prix appliqués seront ceux en vigueur au moment de la commande.</p>
+
+  <h2>5. Modalités de paiement</h2>
+  <p>Les paiements peuvent être effectués par carte bancaire, PayPal, espèces ou virement bancaire. Le paiement est exigé avant toute fourniture de service.</p>
+
+  <h2>6. Accès aux services</h2>
+  <p>Une fois le paiement effectué, l'accès au cours se fera via Calendly ou par téléphone. En cas de difficulté technique, la tutrice est disponible pour vous assister.</p>
+
+  <h2>7. Droit de rétractation</h2>
+  <p>Conformément à la législation en vigueur, vous disposez d'un droit de rétractation de 14 jours à compter de la date d'achat pour annuler votre commande et obtenir un remboursement.</p>
+  <p>Conformément à l'article L221-28 du Code de la consommation, ce droit ne s'applique pas aux prestations de services d'éducation dès lors que l'exécution du service a commencé avec l'accord express du client avant la fin du délai de rétractation.</p>
+  <p>En réservant un cours, le client accepte que l'exécution du service commence immédiatement après confirmation. Si le client souhaite annuler avant que le service ne soit effectué, il peut demander un remboursement à condition que l'annulation intervienne au moins <strong>24 heures avant</strong> la date du cours. Aucune annulation ne sera acceptée une fois le cours réalisé.</p>
+
+  <h2>8. Responsabilités des utilisateurs</h2>
+  <p>Vous vous engagez à respecter les règles d'utilisation de la plateforme et à ne pas reproduire ou distribuer le contenu des cours sans autorisation.</p>
+
+  <h2>9. Litiges</h2>
+  <p>Tout litige relatif à l'interprétation ou l'exécution des présentes CGV sera soumis à la compétence des juridictions françaises.</p>
+</div>
+
+<!-- ══════════════════════════════ POLITIQUE CONFIDENTIALITÉ ══════════════════════════════ -->
+<div id="confidentialite" class="tab-content">
+  <h1>Politique de confidentialité</h1>
+  <p class="subtitle">Éducapro s'engage à respecter la confidentialité de vos informations conformément au RGPD.</p>
+
+  <h2>Introduction</h2>
+  <p>La présente Politique de Confidentialité décrit comment nous collectons, utilisons et protégeons vos données personnelles lorsque vous utilisez notre site educaprocours.com.</p>
+
+  <h2>1. Informations collectées</h2>
+  <p>Les données suivantes sont collectées lors de votre inscription ou réservation de cours :</p>
+  <ul>
+    <li><strong>Données personnelles :</strong> nom, prénom, adresse email, numéro de téléphone, niveau scolaire, matière demandée</li>
+    <li><strong>Données de paiement :</strong> informations liées à vos transactions via notre prestataire de paiement sécurisé</li>
+    <li><strong>Données de connexion :</strong> adresse IP, type de navigateur, comportement de navigation via des cookies</li>
+  </ul>
+
+  <h2>2. Utilisation des données</h2>
+  <p>Les données collectées sont utilisées pour :</p>
+  <ul>
+    <li>Gérer vos réservations et paiements</li>
+    <li>Assigner la tutrice en fonction de votre demande</li>
+    <li>Vous envoyer des informations et rappels concernant les cours</li>
+    <li>Analyser et améliorer nos services</li>
+  </ul>
+
+  <h2>3. Partage de données</h2>
+  <p>Nous ne partageons pas vos données personnelles avec des tiers, sauf pour le traitement des paiements (via nos partenaires de paiement) et dans les cas où la loi l'exige.</p>
+
+  <h2>4. Sécurité des données</h2>
+  <p>Nous mettons en œuvre des mesures de sécurité adaptées pour protéger vos données personnelles contre toute perte, utilisation abusive ou accès non autorisé.</p>
+
+  <h2>5. Durée de conservation</h2>
+  <p>Conformément à la réglementation en vigueur, les données personnelles collectées sont conservées pendant une durée de <strong>trois ans</strong> à compter de la dernière interaction avec le client. Passé ce délai, les données seront anonymisées ou supprimées de manière sécurisée.</p>
+
+  <h2>6. Vos droits</h2>
+  <p>Vous avez le droit d'accéder, de rectifier, de supprimer ou de limiter le traitement de vos données personnelles. Vous pouvez également exercer votre droit d'opposition ou de portabilité en nous contactant :</p>
+  <div class="info-block">
+    📧 <a href="mailto:educapro.cours@gmail.com">educapro.cours@gmail.com</a>
+  </div>
+</div>
+
+<footer>
+  <p>© 2025 EducaPro — <a href="mentions-legales.html">Mentions légales</a> · <a href="mentions-legales.html">CGV</a> · <a href="mentions-legales.html">Politique de confidentialité</a></p>
+</footer>
+
+<script>
+  function showTab(id) {
+    document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+    document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    event.target.classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+</script>
+</body>
+</html>
